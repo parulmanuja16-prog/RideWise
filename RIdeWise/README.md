@@ -1,6 +1,13 @@
 ## RideWise
 
-RideWise is a small in-memory demo of a ride-hailing system implemented in Java. It demonstrates a clear separation between models, services and strategies and is intended as a learning/example project rather than a production system.
+RideWise is a simplified, console-based Ride-Sharing (Uber/Ola style) System, where
+users can:
+● Book rides
+● Find drivers nearby
+● Select different ride allocation strategies (nearest driver, least active driver, etc.)
+● Apply different fare calculation strategies
+● Track trip life-cycle
+    
 
 **Key features**
 - Register riders and drivers
